@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<script>(function(){try{var t=localStorage.getItem("ae-theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+<meta name="description" content="Ahmed M Elngar — Junior Flutter Developer building practical Android & iOS apps. StyliQ, Metro App and FitLife, shown with their real app screens." />
+<link rel="icon" type="image/png" href="assets/images/logo.png" />
+<title>Ahmed M Elngar — Junior Flutter Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="intro" id="intro" role="dialog" aria-label="Intro">
+  <div class="intro-inner">
+    <div class="intro-stage" aria-hidden="true">
+      <div class="intro-glow"></div>
+      <div class="intro-phone-wrap"><div class="intro-phone">
+        <span class="intro-btn intro-btn-action"></span><span class="intro-btn intro-btn-vol1"></span><span class="intro-btn intro-btn-vol2"></span><span class="intro-btn intro-btn-power"></span><span class="intro-btn intro-btn-cam"></span>
+        <div class="intro-screen"><span class="intro-island"></span><span class="intro-glare"></span><span class="intro-home-bar"></span></div>
+      </div></div>
+      <div class="intro-floor"></div>
+      <div class="intro-orbit"></div>
+      <img class="intro-logo" src="assets/images/logo.png" alt="" width="104" height="104" />
+    </div>
+    <p class="intro-name" id="introName" aria-label="Ahmed M Elngar">Ahmed M <span class="intro-grad">Elngar</span></p>
+    <p class="intro-role"><span data-i18n="introRole">Flutter Developer</span></p>
+    <div class="intro-progress" aria-hidden="true"><i></i></div>
+  </div>
+  <button class="intro-skip" id="introSkip" type="button" data-i18n="introSkip">Skip intro</button>
+</div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Ahmed M Elngar">
+      <img class="brand-logo" src="assets/images/logo.png" alt="" width="42" height="42" />
+      <span><span data-i18n="brandName">Ahmed M Elngar</span><small data-i18n="brandSub">Flutter Developer</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#top" class="is-active" aria-current="location" data-i18n="navHome">Home</a>
+      <a href="#education" data-i18n="navEdu">College</a>
+      <a href="#credentials" data-i18n="navCred">Credentials</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#experience" data-i18n="navExp">Experience</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="nav-controls">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+        <button class="lang-opt is-active" type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <span class="lang-sep" aria-hidden="true">·</span>
+        <button class="lang-opt" type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
+      </div>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to Dark Mode" aria-pressed="false" title="Dark Mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.5A8.6 8.6 0 1 1 9.5 3.4a7.2 7.2 0 0 0 11.1 11.1Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
+      </button>
+    </div>
+    <a class="nav-cta" href="https://wa.me/201022690640" target="_blank" rel="noopener" data-i18n="navCta">Let's talk</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-pill"><span class="dot"></span><span data-i18n="heroPill">Junior Flutter Developer</span></span>
+        <h1><span data-i18n="heroTitle1">Building thoughtful mobile</span> <span class="grad" data-i18n="heroTitleGrad">experiences</span></h1>
+        <p class="lede" data-i18n="heroSub">I'm a Flutter developer who loves turning ideas into beautiful, fast and user-friendly apps.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-cv" href="assets/cv/Ahmed_Elngar_CV.pdf" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            <span data-i18n="ctaCv">Download CV</span><span class="pdf-badge" aria-hidden="true">PDF</span></a>
+          <a class="btn btn-ghost" href="#projects"><span data-i18n="ctaProjects">View Projects</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="ctaContact">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/ahmedelngar2005-alt" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>
+            GitHub</a>
+          <a href="https://www.linkedin.com/in/ahmed-m-elngar-18b40236b" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45Z"/></svg>
+            LinkedIn</a>
+          <a href="mailto:ahmedelngar2005@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.3.5L12 11.6 19.7 6H4.3ZM20 8.1l-8 5.9-8-5.9V18h16V8.1Z"/></svg>
+            <span data-i18n="socialEmail">Email</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual hero-photo">
+        <div class="arch-shape" aria-hidden="true"></div><img class="hero-cutout" src="assets/images/hero-cutout.webp" alt="Ahmed M Elngar" width="426" height="648" decoding="async" fetchpriority="high">
+        <span class="hp-chip hp-chip-flutter">Flutter</span>
+        <span class="hp-badge"><img src="assets/images/logo.png" alt="" width="128" height="128" /></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head sec-head-split">
+        <span class="kicker" data-i18n="eduKicker">// COLLEGE</span>
+        <h2 data-i18n="eduTitle">My College</h2>
+      </div>
+      <div class="edu-card">
+        <div class="edu-logo"><img src="assets/images/university.webp" alt="Modern Academy Maadi" loading="lazy" decoding="async" /></div>
+        <div class="edu-main">
+          <span class="edu-badge" data-i18n="eduNow">Currently studying here</span>
+          <h3 dir="ltr">Modern Academy Maadi</h3>
+          <p class="edu-ar-name" lang="ar">مودرن اكاديمي بالمعادي</p>
+          <p class="edu-degree" data-i18n="eduDegree">Bachelor of Business Information Systems (BIS)</p>
+          <p class="edu-desc" data-i18n="eduDesc">A private higher-education institution in Maadi, Cairo.</p>
+          <div class="edu-meta">
+            <span data-i18n="eduChip1">Business Information Systems</span>
+            <span data-i18n="eduPlace">Maadi, Cairo</span>
+            <span data-i18n="eduClass">Class of 2027</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section id="credentials" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="credKicker">// CREDENTIALS</span>
+        <h2 data-i18n="credTitle">Certificates</h2>
+        <p data-i18n="credSub">Verified credentials only.</p>
+      </div>
+      <div class="cred-filters" role="group" aria-label="Certificate filters">
+        <button class="cred-filter is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="credAll">All</button>
+        <button class="cred-filter" type="button" data-filter="mobile" aria-pressed="false" data-i18n="credMobile">Mobile</button>
+        <button class="cred-filter" type="button" data-filter="office" aria-pressed="false">Microsoft Office</button>
+      </div>
+      <div class="cred-grid" id="credGrid">
+        <button class="cert-file" type="button" data-cat="mobile" data-file="iti-flutter.cert" style="--pc:#056b9a" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MOBILE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-iti-flutter.webp" alt="ITI Cross-Platform Mobile App Development with Flutter certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" data-i18n="cert1T">Cross-Platform Mobile App Development with Flutter</span>
+          <span class="cert-issuer" data-i18n="cert1I">Information Technology Institute (ITI) · 102 hours</span>
+          <span class="cert-detail" data-i18n="cert1X">102 hours of cross-platform Flutter training at ITI.</span>
+          <span class="cert-foot"><span class="cred-date" data-i18n="cert1D">20 Sep – 10 Oct 2026</span><span class="cert-chip" data-i18n="certCatMobile">Mobile</span></span>
+        </button>
+        <button class="cert-file" type="button" data-cat="mobile" data-file="hady-heikal.cert" style="--pc:#0f766e" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MOBILE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-hady-heikal.webp" alt="Flutter Mobile App Development certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" data-i18n="cert2T">Flutter Mobile App Development</span>
+          <span class="cert-issuer" data-i18n="cert2I">Certificate of Completion · Eng. Hady Heikal · 30 hours</span>
+          <span class="cert-detail" data-i18n="cert2X">Certificate of Completion · 30 hours with Eng. Hady Heikal.</span>
+          <span class="cert-foot"><span class="cred-date">3/9/2026</span><span class="cert-chip" data-i18n="certCatMobile">Mobile</span></span>
+        </button>
+        <button class="cert-file" type="button" data-cat="mobile" data-file="eg24-flutter.cert" style="--pc:#0e7490" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MOBILE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-eg24-flutter.webp" alt="Flutter &amp; Dart Course certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" data-i18n="cert3T">Flutter &amp; Dart Course</span>
+          <span class="cert-issuer"><span data-i18n="cert3I">Egypt Academy 24 (EG-24)</span> · <span dir="ltr">Verification No. 398C397DCAA1</span></span>
+          <span class="cert-detail" data-i18n="cert3X">Verification No. 398C397DCAA1 · Egypt Academy 24 (EG-24).</span>
+          <span class="cert-foot"><span class="cred-date" data-i18n="cert3D">4 Sep 2026</span><span class="cert-chip" data-i18n="certCatMobile">Mobile</span></span>
+        </button>
+        <button class="cert-file" type="button" data-cat="mobile" data-file="orbscope.cert" style="--pc:#155e75" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MOBILE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-orbscope.webp" alt="OrbScope Cross-Platform Mobile App Developer certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" data-i18n="cert4T">Cross-Platform Mobile App Developer</span>
+          <span class="cert-issuer" data-i18n="cert4I">OrbScope Academy · Certificate of Appreciation</span>
+          <span class="cert-detail" data-i18n="cert4X">Certificate of Appreciation from OrbScope Academy.</span>
+          <span class="cert-foot"><span class="cred-date" data-i18n="cert4D">Certificate of Appreciation</span><span class="cert-chip" data-i18n="certCatMobile">Mobile</span></span>
+        </button>
+        <button class="cert-file" type="button" data-cat="office" data-file="excel-access.cert" style="--pc:#b45309" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MICROSOFT OFFICE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-excel-access.webp" alt="Excel 2019 &amp; Access 2019 certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" dir="ltr">Excel 2019 &amp; Access 2019</span>
+          <span class="cert-issuer" data-i18n="cert5I">Microsoft Egypt · Ministry of Youth &amp; Sports</span>
+          <span class="cert-detail" data-i18n="cert5X">Excel 2019 &amp; Access 2019 · Microsoft Egypt.</span>
+          <span class="cert-foot"><span class="cred-date" data-i18n="cert5D">2 – 6 Feb 2025</span><span class="cert-chip">Microsoft Office</span></span>
+        </button>
+        <button class="cert-file" type="button" data-cat="office" data-file="office-2019.cert" style="--pc:#92400e" aria-haspopup="dialog">
+          <span class="cert-top"><span class="cred-cat">MICROSOFT OFFICE</span><span class="cert-open"><span data-i18n="certOpen">Open file</span><i aria-hidden="true">⤢</i></span></span>
+          <span class="cert-img"><img src="assets/images/cert-office-2019.webp" alt="Word, PowerPoint, Windows 10, Outlook 2019 &amp; Internet certificate" loading="lazy" decoding="async" /></span>
+          <span class="cert-title" dir="ltr">Word, PowerPoint, Windows 10, Outlook 2019 &amp; Internet</span>
+          <span class="cert-issuer" data-i18n="cert6I">Microsoft Egypt · Ministry of Youth &amp; Sports</span>
+          <span class="cert-detail" data-i18n="cert6X">Word, PowerPoint, Windows 10, Outlook 2019 &amp; Internet · Microsoft Egypt.</span>
+          <span class="cert-foot"><span class="cred-date" data-i18n="cert6D">26 – 30 Jan 2025</span><span class="cert-chip">Microsoft Office</span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="proj-hero-card reveal">
+        <span class="ph-glow" aria-hidden="true"></span>
+        <div class="ph-copy">
+          <span class="ph-line" aria-hidden="true"></span>
+          <h2><span data-i18n="projHero1">Turning Ideas Into</span> <span class="ph-grad" data-i18n="projHeroGrad">Apps.</span></h2>
+          <p data-i18n="projHeroDesc">Exploring creativity through mobile applications and meaningful digital experiences.</p>
+          <a class="ph-btn" href="#projGrid"><span data-i18n="exploreWork">Explore My Work</span><span class="ph-arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="ph-visual" aria-hidden="true">
+          <span class="ph-glow"></span>
+          <div class="ph-stage">
+          <svg class="ph-build" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="pb-frame" x1="66" y1="14" x2="234" y2="386" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#d8ccff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#5b21b6"/>
+              </linearGradient>
+              <linearGradient id="pb-screen" x1="72" y1="20" x2="228" y2="380" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1c1846"/><stop offset="1" stop-color="#0b0826"/>
+              </linearGradient>
+              <linearGradient id="pb-hero" x1="82" y1="72" x2="218" y2="130" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/>
+              </linearGradient>
+              <linearGradient id="pb-bar" x1="0" y1="224" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6d28d9"/><stop offset="1" stop-color="#c4b5fd"/>
+              </linearGradient>
+              <radialGradient id="pb-shadow" cx="0" cy="0" r="1" gradientTransform="translate(150 400) scale(80 11)" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#05021a" stop-opacity=".75"/><stop offset="1" stop-color="#05021a" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="pb-clip"><rect x="72" y="20" width="156" height="360" rx="26"/></clipPath>
+            </defs>
+            <rect class="b-screen" x="72" y="20" width="156" height="360" rx="26" fill="url(#pb-screen)"/>
+            <g clip-path="url(#pb-clip)">
+              <g class="b-status">
+            <rect x="84" y="31" width="16" height="4" rx="2" fill="#fff" fill-opacity=".7"/>
+            <rect x="194" y="31.5" width="7" height="3" rx="1.5" fill="#fff" fill-opacity=".45"/>
+            <rect x="205" y="30.5" width="13" height="5" rx="2" fill="#fff" fill-opacity=".3"/>
+              </g>
+              <g class="b-head">
+                <circle cx="90" cy="56" r="8" fill="url(#pb-hero)"/>
+            <rect x="104" y="50" width="46" height="5.5" rx="2.75" fill="#fff" fill-opacity=".78"/>
+            <rect x="104" y="59.5" width="28" height="4" rx="2" fill="#fff" fill-opacity=".3"/>
+            <rect x="203" y="49.5" width="13" height="13" rx="4.5" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+              </g>
+              <g class="b-hero">
+            <rect x="82" y="72" width="136" height="58" rx="14" fill="url(#pb-hero)"/>
+                <circle cx="196" cy="101" r="17" fill="#fff" fill-opacity=".12"/>
+            <rect x="92" y="82" width="30" height="5.5" rx="2.75" fill="#fff" fill-opacity=".85"/>
+            <rect x="92" y="92" width="56" height="4.5" rx="2.25" fill="#fff" fill-opacity=".4"/>
+            <rect x="92" y="104" width="34" height="14" rx="7" fill="#fff" fill-opacity=".92"/>
+            <rect x="99" y="109" width="20" height="4" rx="2" fill="#7c3aed"/>
+              </g>
+              <g class="b-tile1">
+            <rect x="82" y="138" width="64" height="30" rx="10" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".1"/>
+            <rect x="90" y="145" width="20" height="4" rx="2" fill="#fff" fill-opacity=".35"/>
+            <rect x="90" y="153" width="30" height="7" rx="3.5" fill="#a78bfa"/>
+              </g>
+              <g class="b-tile2">
+            <rect x="154" y="138" width="64" height="30" rx="10" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".1"/>
+            <rect x="162" y="145" width="24" height="4" rx="2" fill="#fff" fill-opacity=".35"/>
+            <rect x="162" y="153" width="26" height="7" rx="3.5" fill="#60a5fa"/>
+              </g>
+              <g class="b-chart">
+            <rect x="82" y="176" width="136" height="62" rx="12" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+            <rect x="90" y="184" width="34" height="4" rx="2" fill="#fff" fill-opacity=".3"/>
+            <rect x="92" y="224" width="116" height="1.2" rx="0.6" fill="#fff" fill-opacity=".12"/>
+              </g>
+              <g class="b-bar1"><rect x="100" y="204" width="12" height="20" rx="4" fill="url(#pb-bar)" fill-opacity="0.75"/></g>
+              <g class="b-bar2"><rect x="124" y="192" width="12" height="32" rx="4" fill="url(#pb-bar)" fill-opacity="0.8"/></g>
+              <g class="b-bar3"><rect x="148" y="210" width="12" height="14" rx="4" fill="url(#pb-bar)" fill-opacity="0.7"/></g>
+              <g class="b-bar4"><rect x="172" y="184" width="12" height="40" rx="4" fill="url(#pb-bar)" fill-opacity="0.9"/></g>
+              <g class="b-bar5"><rect x="196" y="198" width="12" height="26" rx="4" fill="url(#pb-bar)" fill-opacity="1"/></g>
+              <g class="b-row1">
+            <rect x="82" y="244" width="136" height="30" rx="10" fill="#fff" fill-opacity=".05"/>
+                <circle cx="97" cy="259" r="8" fill="#8b5cf6" fill-opacity=".38"/>
+            <rect x="111" y="251.5" width="52" height="4.5" rx="2.25" fill="#fff" fill-opacity=".5"/>
+            <rect x="111" y="261" width="34" height="4" rx="2" fill="#fff" fill-opacity=".22"/>
+                <circle cx="204" cy="259" r="2" fill="#fff" fill-opacity=".3"/>
+              </g>
+              <g class="b-row2">
+            <rect x="82" y="279" width="136" height="30" rx="10" fill="#fff" fill-opacity=".05"/>
+                <circle cx="97" cy="294" r="8" fill="#8b5cf6" fill-opacity=".38"/>
+            <rect x="111" y="286.5" width="52" height="4.5" rx="2.25" fill="#fff" fill-opacity=".5"/>
+            <rect x="111" y="296" width="34" height="4" rx="2" fill="#fff" fill-opacity=".22"/>
+                <circle cx="204" cy="294" r="2" fill="#fff" fill-opacity=".3"/>
+              </g>
+              <g class="b-row3">
+            <rect x="82" y="314" width="136" height="30" rx="10" fill="#fff" fill-opacity=".05"/>
+                <circle cx="97" cy="329" r="8" fill="#8b5cf6" fill-opacity=".38"/>
+            <rect x="111" y="321.5" width="52" height="4.5" rx="2.25" fill="#fff" fill-opacity=".5"/>
+            <rect x="111" y="331" width="34" height="4" rx="2" fill="#fff" fill-opacity=".22"/>
+                <circle cx="204" cy="329" r="2" fill="#fff" fill-opacity=".3"/>
+              </g>
+              <g class="b-tab">
+            <rect x="82" y="352" width="136" height="22" rx="11" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".08"/>
+            <rect x="93" y="357" width="24" height="12" rx="6" fill="#8b5cf6" fill-opacity=".95"/>
+                <circle cx="105" cy="363" r="2.8" fill="#fff" fill-opacity=".95"/>
+                <circle cx="133" cy="363" r="2.6" fill="#fff" fill-opacity=".28"/>
+                <circle cx="158" cy="363" r="2.6" fill="#fff" fill-opacity=".28"/>
+                <circle cx="183" cy="363" r="2.6" fill="#fff" fill-opacity=".28"/>
+              </g>
+            </g>
+            <ellipse class="b-base" cx="150" cy="400" rx="80" ry="11" fill="url(#pb-shadow)"/>
+            <g class="b-notch"><rect x="132" y="27" width="36" height="8" rx="4" fill="#05030f"/></g>
+            <rect class="b-frame" x="66" y="14" width="168" height="372" rx="32" fill="none" stroke="url(#pb-frame)" stroke-width="2"/>
+            <rect x="63" y="118" width="2.6" height="26" rx="1.3" fill="#4c1d95"/>
+            <rect x="63" y="154" width="2.6" height="26" rx="1.3" fill="#4c1d95"/>
+            <rect x="234.4" y="140" width="2.6" height="34" rx="1.3" fill="#4c1d95"/>
+          </svg>
+          </div>
+        </div>
+      </div>
+      <div id="projShowcase"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="procKicker">// HOW I BUILD</span>
+        <h2 data-i18n="procTitle">From user flow to a polished app</h2>
+        <p data-i18n="procSub">The same order I followed on StyliQ, Metro and FitLife — screens first, structure underneath, polish last.</p>
+      </div>
+      <div class="proc-grid">
+        <article class="proc-card">
+          <span class="pn">01</span>
+          <h3 data-i18n="proc1T">Understand the user flow</h3>
+          <p data-i18n="proc1B">Map the journey before writing code: what the user opens the app for, and the fewest screens that get them there.</p>
+          <div class="tools"><span>user flows</span><span>screen map</span></div>
+        </article>
+        <article class="proc-card">
+          <span class="pn">02</span>
+          <h3 data-i18n="proc2T">Build the UI in Flutter</h3>
+          <p data-i18n="proc2B">Turn designs into responsive Flutter screens that hold up on real Android and iOS sizes, not just the emulator.</p>
+          <div class="tools"><span>Flutter</span><span>Dart</span><span>Figma</span></div>
+        </article>
+        <article class="proc-card">
+          <span class="pn">03</span>
+          <h3 data-i18n="proc3T">Wire state &amp; data</h3>
+          <p data-i18n="proc3B">BLoC/Cubit keeps state predictable; Firebase and SQLite keep data where the app needs it — synced or on-device.</p>
+          <div class="tools"><span>BLoC/Cubit</span><span>Firebase</span><span>SQLite</span></div>
+        </article>
+        <article class="proc-card">
+          <span class="pn">04</span>
+          <h3 data-i18n="proc4T">Test &amp; polish</h3>
+          <p data-i18n="proc4B">Run the full flow end to end, fix the awkward states — empty, loading, error — then ship a clean build.</p>
+          <div class="tools"><span>Android Studio</span><span>Git</span><span>GitHub</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="skillKicker">// SKILLS</span>
+        <h2 data-i18n="skillTitle">A mobile-only toolkit</h2>
+        <p data-i18n="skillSub">Everything here is used inside the three apps above — nothing listed for decoration.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3><span class="dot"></span><span data-i18n="skill1T">App development</span></h3>
+          <ul>
+            <li><b>Flutter</b><span data-i18n="skillFlutter">Android &amp; iOS, one codebase</span></li>
+            <li><b>Dart</b><span data-i18n="skillDart">app logic &amp; UI</span></li>
+            <li><b>BLoC / Cubit</b><span data-i18n="skillBloc">state management</span></li>
+            <li><b data-i18n="skillResp">Responsive layouts</b><span data-i18n="skillRespS">real device sizes</span></li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><span class="dot"></span><span data-i18n="skill2T">Data &amp; backend</span></h3>
+          <ul>
+            <li><b>Firebase</b><span data-i18n="skillFb">auth &amp; cloud data</span></li>
+            <li><b>SQLite</b><span data-i18n="skillSql">on-device storage</span></li>
+            <li><b>NoSQL</b><span data-i18n="skillNo">local app data</span></li>
+            <li><b data-i18n="skillRest">REST-ready structure</b><span data-i18n="skillRestS">clean data layer</span></li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3><span class="dot"></span><span data-i18n="skill3T">Tools &amp; workflow</span></h3>
+          <ul>
+            <li><b>Git &amp; GitHub</b><span data-i18n="skillGit">version control</span></li>
+            <li><b>Android Studio</b><span data-i18n="skillAs">build &amp; debug</span></li>
+            <li><b>VS Code</b><span data-i18n="skillVs">daily editor</span></li>
+            <li><b>Figma</b><span data-i18n="skillFig">implementing designs</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="expKicker">// JOURNEY</span>
+        <h2 data-i18n="expTitle">Experience</h2>
+      </div>
+      <div class="exp-grid">
+        <article class="exp-card">
+          <div class="exp-logo"><img src="assets/images/iti-logo.webp" alt="Information Technology Institute (ITI)" width="420" height="256" loading="lazy" decoding="async" /></div>
+          <span class="exp-status" data-i18n="expDone">Completed</span>
+          <h3 data-i18n="exp1T">ITI Training</h3>
+          <dl class="exp-rows">
+            <div class="exp-row"><dt data-i18n="expChallenge">CHALLENGE</dt><dd data-i18n="exp1C">Turn a 102-hour cross-platform track into skills I could actually apply, not just theory.</dd></div>
+            <div class="exp-row"><dt data-i18n="expAction">ACTION</dt><dd data-i18n="exp1A">Completed all 102 training hours and applied each concept in hands-on Flutter projects.</dd></div>
+            <div class="exp-row"><dt data-i18n="expResult">RESULT</dt><dd data-i18n="exp1R">Finished the track with practical projects and a solid foundation in building cross-platform mobile apps.</dd></div>
+          </dl>
+        </article>
+        <article class="exp-card is-highlight">
+          <div class="exp-logo"><img src="assets/images/depi-logo.webp" alt="Digital Egypt Pioneers Initiative (DEPI)" width="420" height="386" loading="lazy" decoding="async" /></div>
+          <span class="exp-status" data-i18n="expOngoing">Ongoing</span>
+          <h3 data-i18n="exp2T">DEPI Training</h3>
+          <dl class="exp-rows">
+            <div class="exp-row"><dt data-i18n="expChallenge">CHALLENGE</dt><dd data-i18n="exp2C">Go deeper into mobile app development with Flutter and Dart while keeping up with a structured training pace.</dd></div>
+            <div class="exp-row"><dt data-i18n="expAction">ACTION</dt><dd data-i18n="exp2A">Taking part in DEPI training and practicing through real projects such as FitLife.</dd></div>
+            <div class="exp-row"><dt data-i18n="expResult">RESULT</dt><dd data-i18n="exp2R">A growing project portfolio and stronger Flutter and Dart skills as the program continues.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <span class="kicker contact-kicker" data-i18n="contactKicker">// CONTACT</span><br /><span class="avail"><span class="dot"></span><span data-i18n="contactAvail">Available now</span></span>
+      <h2 style="margin-top:20px" data-i18n="contactTitle">Have an app to build, or a Flutter seat to fill?</h2>
+      <p class="sub" data-i18n="contactSub">I'm open to junior Flutter roles, internships and freelance app projects. The fastest way to reach me is WhatsApp.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-primary" href="https://wa.me/201022690640" target="_blank" rel="noopener" data-i18n="ctaWhats2">Message on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:ahmedelngar2005@gmail.com" data-i18n="ctaEmail">Send an email</a>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://wa.me/201022690640" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.73-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>
+          <div class="cl">WhatsApp</div><div class="cv" dir="ltr">+20 102 269 0640</div>
+        </a>
+        <a class="contact-card" href="mailto:ahmedelngar2005@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2.3.5L12 11.6 19.7 6H4.3ZM20 8.1l-8 5.9-8-5.9V18h16V8.1Z"/></svg>
+          <div class="cl" data-i18n="cardEmail">Email</div><div class="cv">ahmedelngar2005@gmail.com</div>
+        </a>
+        <a class="contact-card" href="https://github.com/ahmedelngar2005-alt" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>
+          <div class="cl">GitHub</div><div class="cv">ahmedelngar2005-alt</div>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/ahmed-m-elngar-18b40236b" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45Z"/></svg>
+          <div class="cl">LinkedIn</div><div class="cv" data-i18n="brandName">Ahmed M Elngar</div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span class="foot-brand"><img class="foot-logo" src="assets/images/logo.png" alt="" width="24" height="24" loading="lazy" decoding="async" />© 2026 <span data-i18n="brandName">Ahmed M Elngar</span> — <span data-i18n="footRole">Junior Flutter Developer, Cairo</span></span>
+    <span data-i18n="footNote">Built around one idea: show the app, not just the résumé.</span>
+  </div>
+</footer>
+<!-- PROJECT SHOWCASE -->
+<div class="showcase" id="projOverlay" hidden>
+  <div class="show-backdrop" data-show-close></div>
+  <div class="show-panel" id="showPanel" role="dialog" aria-modal="true" aria-labelledby="showTitle">
+    <button class="show-close" id="showClose" type="button" aria-label="Close project"><span aria-hidden="true">✕</span></button>
+    <div class="show-stage" id="showStage">
+      <div class="show-glow" aria-hidden="true"></div>
+      <div class="show-trio" id="showTrio">
+        <button type="button" class="trio-phone trio-side" id="trioPrev" aria-label="Previous screen"><img id="trioPrevImg" alt="" width="720" height="1280" decoding="async" /></button>
+        <div class="trio-phone trio-center" id="showPhone"><img id="showImg" alt="" width="720" height="1280" decoding="async" /></div>
+        <button type="button" class="trio-phone trio-side" id="trioNext" aria-label="Next screen"><img id="trioNextImg" alt="" width="720" height="1280" decoding="async" /></button>
+      </div>
+      <button class="show-arrow show-prev" id="showPrev" type="button" aria-label="Previous screen"><span aria-hidden="true">‹</span></button>
+      <button class="show-arrow show-next" id="showNext" type="button" aria-label="Next screen"><span aria-hidden="true">›</span></button>
+      <p class="show-caption" id="showCaption" aria-live="polite"></p>
+      <div class="show-thumbs" id="showThumbs"></div>
+    </div>
+    <div class="show-info">
+      <span class="show-tag" id="showTag"></span>
+      <h3 id="showTitle"></h3>
+      <p class="show-desc" id="showDesc"></p>
+      <div class="chip-row" id="showStack"></div>
+      <p class="role-line" id="showRole"></p>
+      <div class="show-step"><span class="st" id="showStepT"></span><span class="sb" id="showStepB"></span></div>
+      <div class="show-progress" aria-hidden="true"><i id="showProgress"></i></div>
+      <div class="show-nav">
+        <button class="btn-back" id="showBack" type="button" data-i18n="prev">Back</button>
+        <button class="btn-view" id="showNextBtn" type="button" data-i18n="next">Next screen</button>
+      </div>
+      <a class="show-gh" id="showGithub" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.7 1.297-.7 1.09 0 1.98.745 1.98.745a1.688 1.688 0 0 0 1.02 1.24c-.096.267-.333.56-.333.56-1.36 2.3.74 2.3.74 2.3 1.44.13 2.24-1.12 2.24-1.12.63-1.6 2.46-1.15 3.06-.87.1.68.37 1.15.67 1.42-2.35.26-4.82 1.17-4.82 5.22 0 1.16.42 2.11 1.1 2.85-.11.27-.48 1.36.1 2.83 0 0 .9.29 2.94-1.1a10.2 10.2 0 0 1 5.34 0c2.04 1.39 2.94 1.1 2.94 1.1.58-1.47.21-2.56.1-2.83.68-.74 1.1-1.69 1.1-2.85 0-4.05-2.47-4.96-4.83-5.22.38-.33.72-.97.72-1.96 0-1.42-.01-2.56-.01-2.91 0-.28.19-.62.7-.51 4.12.45 7.04 3.94 7.04 8.21 0 4.58-3.72 8.3-8.3 8.3"/></svg>
+        <span data-i18n="viewCode">View the code on GitHub</span>
+      </a>
+    </div>
+  </div>
+</div>
+<!-- CERTIFICATE LIGHTBOX -->
+<div class="cert-lightbox" id="certLightbox" hidden>
+  <div class="cert-lb-backdrop" data-cert-close></div>
+  <figure class="cert-lb-panel" id="certLbPanel" role="dialog" aria-modal="true" aria-labelledby="certLbTitle">
+    <div class="cert-lb-imgwrap"><img id="certLbImg" alt="" decoding="async" /></div>
+    <figcaption class="cert-lb-caption">
+      <div class="cert-lb-top"><span class="cert-lb-file" id="certLbFile"></span><span class="cert-lb-count" id="certLbCount"></span></div>
+      <h3 id="certLbTitle"></h3>
+      <p class="cert-lb-issuer" id="certLbIssuer"></p>
+      <p class="cert-lb-detail" id="certLbDetail"></p>
+      <div class="cert-lb-meta"><span class="cert-lb-date" id="certLbDate"></span><span class="cert-lb-chip" id="certLbChip"></span></div>
+    </figcaption>
+    <button class="cert-lb-btn cert-lb-close" id="certLbClose" type="button" aria-label="Close certificate"><span aria-hidden="true">✕</span></button>
+    <button class="cert-lb-btn cert-lb-prev" id="certLbPrev" type="button" aria-label="Previous certificate"><span aria-hidden="true">‹</span></button>
+    <button class="cert-lb-btn cert-lb-next" id="certLbNext" type="button" aria-label="Next certificate"><span aria-hidden="true">›</span></button>
+  </figure>
+</div>
+
+</body>
+</html>
