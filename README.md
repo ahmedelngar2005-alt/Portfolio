@@ -1,12 +1,12 @@
-# Ahmed M Elngar — Portfolio (FILES variant)
+# Ahmed M Elngar — Portfolio
 
 Junior Flutter Developer portfolio: StyliQ, Metro App and FitLife shown with
 their real app screens (featured project card + project cards + full-screen
 showcase), College and Certificates sections, Dark/Light Mode (dark by
 default), and English/Arabic with RTL (🌐 EN·AR).
 
-- Live: https://ahmed-elngar-portfolio-files.vercel.app/
-- Repo: `azronvexar-del/ahmed-elngar-portfolio-files`
+- Live: https://ahmed-m-elngar-portfolio.vercel.app/
+- Repo: `azronvexar-del/portfolio`
 
 Plain HTML/CSS/JS — no build step, no framework, no dependencies
 (Google Fonts is the only external request).
@@ -36,16 +36,19 @@ assets/
     ├── cert-iti-flutter.webp
     ├── cert-office-2019.webp
     ├── cert-orbscope.webp
+    ├── depi-logo.webp
     ├── fit-1.webp
     ├── fit-2.webp
     ├── fit-3.webp
     ├── fit-4.webp
     ├── hero-cutout.webp
+    ├── iti-logo.webp
     ├── logo.png
     ├── metro-1.webp
     ├── metro-2.webp
     ├── metro-3.webp
     ├── metro-4.webp
+    ├── og-share-card.png   Link-preview card (og:image, 1200×630).
     ├── styliq-1.webp
     ├── styliq-2.webp
     ├── styliq-3.webp
@@ -104,6 +107,6 @@ matches production paths exactly, so prefer it when checking changes.
 ## Deploy
 
 The Vercel project for this repo auto-deploys on push: pushing to `main` of
-`azronvexar-del/ahmed-elngar-portfolio-files` publishes to
-https://ahmed-elngar-portfolio-files.vercel.app/ with no build step
+`azronvexar-del/portfolio` publishes to
+https://ahmed-m-elngar-portfolio.vercel.app/ with no build step
 (static site, repo root as output).
